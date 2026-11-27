@@ -29,8 +29,13 @@ Copy `SKILL.md` into your agent's skills folder, or run the script:
 scripts/run.sh "Luna, a tiny firefly, is afraid of the dark" ./out/luna
 ```
 
-Requires the [Pollinations CLI](https://www.npmjs.com/package/@pollinations/cli)
-(`polli auth login` first) or `POLLINATIONS_API_KEY`.
+Requires the [Pollinations CLI](https://www.npmjs.com/package/@pollinations/cli).
+
+**Authentication — no API key needed:** run `polli auth login` and approve
+the sign-in in your browser. It connects with your Pollinations account
+(device flow via enter.pollinations.ai, billing through Pollinations Pay) —
+you never have to supply your own API key. `POLLINATIONS_API_KEY` is only
+an optional, advanced alternative for server-side / automated runs.
 
 ## Example
 

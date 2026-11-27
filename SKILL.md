@@ -13,9 +13,15 @@ model, and a single HTML storybook page with an audio player.
 ## Setup
 
 You need the Pollinations API. Prefer the `polli` CLI when it is installed;
-otherwise call the REST API directly. Never paste an API key into a chat, a
-file, or a command argument — use `polli auth login` or the
-`POLLINATIONS_API_KEY` environment variable.
+otherwise call the REST API directly.
+
+**Authentication — no API key needed:** sign in with `polli auth login`.
+It uses a device flow — the CLI shows a code, you approve it in your
+browser with your Pollinations account (billing through Pollinations Pay) —
+and the CLI stores the issued key itself. Users never have to supply their
+own API key. `POLLINATIONS_API_KEY` is only an optional, advanced
+alternative for server-side / automated runs, never a requirement.
+Never paste an API key into a chat, a file, or a command argument.
 
 Cheap defaults that work — all verified on a free/quest balance
 (27 Nov 2026, real runs, see Costs):
